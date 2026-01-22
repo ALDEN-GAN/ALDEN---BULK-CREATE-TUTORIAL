@@ -1,0 +1,7 @@
+{
+  "name": "Bulk Create Master",
+  "description": "A comprehensive one-page tutorial for mastering Canva's Bulk Create feature, featuring interactive guides and an AI-powered content generator for batch projects.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
